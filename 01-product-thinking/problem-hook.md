@@ -2,11 +2,10 @@
 
 ## Responses
 - **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic
-- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If RouteLogic does nothing for the next 12 months, it risks becoming the system of record but not the system of work.
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If RouteLogic does nothing for the next 12 months, it will become an increasingly expensive system of record while competitors capture the frontline workflows that drive customer retention and market share.
 - **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** "I just need to prove I delivered this package. Why am I fighting software to upload a picture?"
 - **Problem hook, summarize the business risk and user pain into one urgent sentence.:** RouteLogic is losing the frontline: drivers and dispatchers can't reliably complete core tasks in the product, forcing them into shadow workflows that undermine data quality, reduce adoption, and create growing competitive and renewal risk.
-- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For drivers and field supervisors, we will make RouteLogic the easiest way to document, communicate, and execute delivery work because if frontline teams don't adopt RouteLogic now, competitors will own the workflow that ultimately drives customer retention and growth.
-
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For drivers and field supervisors, we will make RouteLogic the easiest and most dependable way to complete deliveries, communicate exceptions, and capture proof-of-delivery because every moment users need a workaround is a moment RouteLogic loses trust, adoption, and strategic relevance.
 ## Cold-read your own hook
 - **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes. This is a high-stakes strategic threat, not a minor inconvenience.
 
@@ -26,7 +25,7 @@ Customers are actively evaluating leaner competitors with stronger frontline exp
 
 Verdict: The risk is significant enough to justify a company-level strategic initiative such as Velocity.
 - **Is the moment of misery a systemic problem or just an edge case?:** It is a systemic problem. The same pattern appears across drivers, dispatchers, warehouse leads, and operations managers: when RouteLogic is needed in real-world conditions, users routinely fall back to external tools. The workarounds are widespread, repeatable, and built into daily operations.
-- **Users haven't created a backup for one workflow; they've created backups for all critical workflows**
+**Users haven't created a backup for one workflow; they've created backups for all critical workflows**
 - **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** 
 
 Directionally yes, if Velocity focuses on speed, reliability, and trust.
