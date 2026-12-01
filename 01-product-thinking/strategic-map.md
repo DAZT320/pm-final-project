@@ -1,3 +1,4 @@
+![Uploading strategic-map.png…]()
 [RouteLogic_McKinsey_Strategy_Slide.pptx](https://github.com/user-attachments/files/35671019/RouteLogic_McKinsey_Strategy_Slide.pptx)
 # Strategic Discovery Map (Module 1)
 
