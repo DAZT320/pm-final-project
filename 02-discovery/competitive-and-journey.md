@@ -21,3 +21,4 @@ The driver questions whether the proof-of-delivery photo will upload successfull
 The driver decides,"I'll just text dispatch and move on."
 - **The evidence, a specific quote or behavior from the research that proves this:** "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead." (UXR-01, Delivery Driver)
 - **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/journey-map
+<img width="1326" height="741" alt="future_state_journey_map" src="https://github.com/user-attachments/assets/f6f03878-149d-4885-ad27-749a596103fb" />
