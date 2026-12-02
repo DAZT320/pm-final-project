@@ -3,7 +3,8 @@
 **Team:** 2 engineers + 1 designer + 1 CS lead
 
 [View the rendered RouteLogic roadmap](https://dazt320.github.io/pm-final-project/04-roadmap/routelogic_velocity_roadmap.html)
-[View the prototype] https://route-ready-stopflow.lovable.app/
+
+[View the prototype](https://route-ready-stopflow.lovable.app/)
 
 ## Strategic anchors
 - **Persona:** Delivery Driver
