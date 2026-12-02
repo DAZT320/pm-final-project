@@ -73,19 +73,19 @@ With Driver Alert Notifications, route changes are surfaced immediately inside R
 - The prototype must never generate fictional route changes, stop data, customer information, delivery requirements, or operational instructions. Only predefined prototype data may be displayed.
 ### Decision log
 - Decision #1
-- Driver Acknowledgement was deliberately excluded from the MVP because the initiative's objective is reducing frontline friction. Receiving and understanding a route change supports the primary metric; acknowledging it does not.
+  Driver Acknowledgement was deliberately excluded from the MVP because the initiative's objective is reducing frontline friction. Receiving and understanding a route change supports the primary metric; acknowledging it does not.
 - Decision #2
-- We prioritized alert delivery and route visibility over coordinator productivity enhancements because the research shows RouteLogic is losing trust at the frontline workflow level, not the reporting layer.
+  We prioritized alert delivery and route visibility over coordinator productivity enhancements because the research shows RouteLogic is losing trust at the frontline workflow level, not the reporting layer.
 ### Evals
 - Evaluation 1: Route Update Discovery
-- Target: ≥ 95%
-- Drivers can successfully locate route changes from notifications.
+  Target: ≥ 95%
+  Drivers can successfully locate route changes from notifications.
 - Evaluation 2: Time-to-Route
-- Target: ≤ 10 seconds
-- Time from notification appearance to route update view.
+  Target: ≤ 10 seconds
+  Time from notification appearance to route update view.
 - Evaluation 3: Route Change Comprehension
-- Target: ≥ 90%
-- Drivers correctly identify all route changes during prototype testing.
+  Target: ≥ 90%
+  Drivers correctly identify all route changes during prototype testing.
 
 ## MoSCoW scope
 - **Must:** One-Tap Open to Updated Route; Why: Drivers should never need to search for the updated route.; Requirement; Selecting a notification opens the affected route directly.; Updated information is clearly highlighted.; Directly addresses; Administrative friction during active route execution.
