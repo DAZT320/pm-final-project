@@ -2,6 +2,8 @@
 
 **Team:** 2 engineers + 1 designer + 1 CS lead
 
+[View the rendered RouteLogic roadmap](https://dazt320.github.io/pm-final-project/04-roadmap/routelogic_velocity_roadmap.html)
+
 ## Strategic anchors
 - **Persona:** Delivery Driver
 - **Primary metric:** Integrated workflow adoption: To reduce reliance on texts, photos, and paper, raise the share of eligible stops completed entirely in RouteLogic—including confirmation, proof of delivery, and exception handling—by at least 20 percentage points from the pre-launch baseline.
